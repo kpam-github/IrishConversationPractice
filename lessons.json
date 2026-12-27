@@ -7,17 +7,24 @@
   },
   "lessons": [
     {
-      "title": "Telling The Time",
+      "title": "Telling The Time (Accent: Connemara)",
       "category": "Numbers",
       "path": "lessons/telling-the-time.html",
       "description": "Practise telling the time from 1 to 12",
       "level": "Beginner"
     },
     {
-      "title": "The Meeting",
+      "title": "The Meeting (Accent: Kerry)",
       "category": "Groups of People",
       "path": "lessons/the-meeting.html",
       "description": "Meetings with people that started well but didn't end well.",
+      "level": ""
+    },
+    {
+      "title": "He arrived early (Accent: Rinn)",
+      "category": "Periods of the Day",
+      "path": "lessons/new-lesson-3.html",
+      "description": "A man arrived early",
       "level": ""
     }
   ]
