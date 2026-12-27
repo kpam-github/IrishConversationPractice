@@ -2,29 +2,22 @@
   "title": "Irish Conversation Practice",
   "subtitle": "Choose a lesson to begin practising.",
   "donation": {
-    "url": "https://www.google.com/?zx=1794518663751",
+    "url": "https://buymeacoffee.com/irishconversationpractice",
     "message": "All lessons are free. If you find them useful, you can support the creation of more lessons with an optional donation. Thank you!"
   },
   "lessons": [
     {
-      "title": "L1",
-      "category": "T1",
-      "path": "lessons/nature.html",
-      "description": "Practise common greetings and introductions.",
+      "title": "Telling The Time",
+      "category": "Numbers",
+      "path": "lessons/telling-the-time.html",
+      "description": "Practise telling the time from 1 to 12",
       "level": "Beginner"
     },
     {
-      "title": "q1",
-      "category": "h1",
-      "path": "lessons/historyqs.html",
-      "description": "Practise common greetings and introductions.",
-      "level": "Beginner"
-    },
-    {
-      "title": "historyqstwo",
-      "category": "T1",
-      "path": "lessons/historyqstwo.html",
-      "description": "Slayer",
+      "title": "The Meeting",
+      "category": "Groups of People",
+      "path": "lessons/the-meeting.html",
+      "description": "Meetings with people that started well but didn't end well.",
       "level": ""
     }
   ]
