@@ -10,21 +10,28 @@
       "title": "Telling The Time (Accent: Connemara)",
       "category": "Numbers",
       "path": "lessons/telling-the-time.html",
-      "description": "It is one o'clock. Later on, it will be two o'clock. After a while, it will be 3 o'clock.It is four o'clock. Later on, It will be five o'cock. After a while, it will be six o'clock, seven o'clock, eight o'clock, nine o'clock, ten o'clock, eleven o'clock, twelve o'clock. An hour before nightfall, it was six o'clock. Not long before then, it was five o'clock.",
+      "description": "It is one o'clock. Later on, it will be two o'clock. After a while, it will be three...",
       "level": ""
     },
     {
       "title": "The Meeting (Accent: Kerry)",
       "category": "Groups of People",
       "path": "lessons/the-meeting.html",
-      "description": "The meeting takes place today. The year before last, we had a meeting. There was a good attendance at the meeting. It would take too long to enumerate all who were there. At a subsequent meeting, we were agreed about the price. In spite of all that, this time last year, we had a meeting again and there was only a meagre attendance at the meeting. A year last March, the meeting was postponed",
+      "description": "The meeting takes place today. The year before last, we had a...",
       "level": ""
     },
     {
       "title": "He arrived early (Accent: Rinn)",
       "category": "Periods of the Day",
       "path": "lessons/he-arrived-early.html",
-      "description": "Bhí sé ar a chois go moch. Mochóirí maith é. D’fhág sé go luath. Tháinig sé aréir nó, ba chirte dom a rá, go moch ar maidin. Tháinig sé mar a bhí socraithe aige.",
+      "description": "He was early afoot. He is an early waker...",
+      "level": ""
+    },
+    {
+      "title": "The People Came (Accent: Donegal)",
+      "category": "Groups of People",
+      "path": "lessons/the-people-came.html",
+      "description": "A few days ago, the people came in groups. They stood in groups...",
       "level": ""
     }
   ]
