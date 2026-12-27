@@ -28,10 +28,24 @@
       "level": ""
     },
     {
+      "title": "The Meeting Gapfill",
+      "category": "Groups of People",
+      "path": "lessons/The_Meeting.html",
+      "description": "Fill in the words",
+      "level": ""
+    },
+    {
       "title": "He Arrived Early (Accent: Rinn)",
       "category": "Periods of the Day",
       "path": "lessons/he-arrived-early.html",
       "description": "He was early afoot. He is an early waker...",
+      "level": ""
+    },
+    {
+      "title": "He Arrived Early Gapfill",
+      "category": "Periods of the Day",
+      "path": "lessons/He_Arrived_Early.html",
+      "description": "Fill in the words",
       "level": ""
     },
     {
@@ -42,10 +56,24 @@
       "level": ""
     },
     {
+      "title": "The People Came Gapfill",
+      "category": "Groups of People",
+      "path": "lessons/The_People_Came.html",
+      "description": "Fill in the Gaps",
+      "level": ""
+    },
+    {
       "title": "He is Rich! (Accent: Mayo)",
       "category": "Material Resources",
       "path": "lessons/he-is-wealthy.html",
       "description": "He is considered rich. As a matter of fact...",
+      "level": ""
+    },
+    {
+      "title": "He Is Rich! Gapfill",
+      "category": "Material Resources",
+      "path": "lessons/He_Is_Rich.html",
+      "description": "Fill in the words",
       "level": ""
     }
   ]
