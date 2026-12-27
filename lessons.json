@@ -14,6 +14,13 @@
       "level": ""
     },
     {
+      "title": "Telling The Time Gapfill",
+      "category": "Numbers",
+      "path": "lessons/Telling_The_Time.html",
+      "description": "Fill in the words",
+      "level": ""
+    },
+    {
       "title": "The Meeting (Accent: Kerry)",
       "category": "Groups of People",
       "path": "lessons/the-meeting.html",
@@ -21,7 +28,7 @@
       "level": ""
     },
     {
-      "title": "He arrived early (Accent: Rinn)",
+      "title": "He Arrived Early (Accent: Rinn)",
       "category": "Periods of the Day",
       "path": "lessons/he-arrived-early.html",
       "description": "He was early afoot. He is an early waker...",
