@@ -75,6 +75,20 @@
       "path": "lessons/He_Is_Rich.html",
       "description": "Fill in the words",
       "level": ""
+    },
+    {
+      "title": "I Came (Accent: Connemara)",
+      "category": "Coming and Going",
+      "path": "lessons/i-came-accent-connemara.html",
+      "description": "I came across over the bridge. I came...",
+      "level": ""
+    },
+    {
+      "title": "I Came Gapfill",
+      "category": "Coming and Going",
+      "path": "lessons/I_Came.html",
+      "description": "Fill in the blanks",
+      "level": ""
     }
   ]
 }
